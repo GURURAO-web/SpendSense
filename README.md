@@ -203,15 +203,6 @@ Requesting an expense that does not exist returns `404 Not Found` with a structu
 }
 ```
 
-## Roadmap
-
-- Input validation with Jakarta Bean Validation (`@NotNull`, `@Positive`)
-- Date-range filtering and monthly / category summaries
-- Pagination and sorting for the list endpoint
-- DTOs to decouple the API from the entity
-- OpenAPI / Swagger documentation
-- Unit and integration tests
-
 ## Author
 
-Built by **<your-name>** — [GitHub](https://github.com/<your-username>)
+Built by **<your-name>** — [GURU HEMANTH](https://github.com/<GURURAO-web>)
